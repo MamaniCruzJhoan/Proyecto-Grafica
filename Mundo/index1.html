@@ -1,0 +1,99 @@
+<!-- index.html actualizado -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEA-CATAVI Mundo Interactivo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="icon"><i class="fas fa-bolt"></i></span>
+            <span>CEA <span class="catavi">Catavi</span></span>
+        </div>
+       
+    </nav>
+
+    <!-- Resto del contenido permanece igual -->
+    <div id="container"></div>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>CEA-CATAVI</h1>
+        <p>🎮 Usa WASD para moverte</p>
+        <p>🖱️ Mueve el mouse para mirar</p>
+        <p>🚪 Acércate a la puerta para ingresar</p>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <h3>Controles</h3>
+        <p>⬆️ W - Avanzar</p>
+        <p>⬇️ S - Retroceder</p>
+        <p>⬅️ A - Izquierda</p>
+        <p>➡️ D - Derecha</p>
+        <p>🖱️ Mouse - Rotar vista</p>
+        <p>🔄 Click - Info edificios</p>
+    </div>
+
+    <!-- Instructions -->
+    <div class="instructions" id="instructions">
+        <h2>¡Bienvenido al Campus Virtual CEA-CATAVI!</h2>
+        <p>Explora nuestras instalaciones en 3D.</p>
+        <p>Usa las teclas <strong>W, A, S, D</strong> para moverte.</p>
+        <p>Acércate al edificio principal y presiona <strong>E</strong> para ingresar.</p>
+        <button class="start-btn" onclick="hideInstructions()">Comenzar Tour</button>
+    </div>
+
+    <!-- Enter Prompt -->
+    <div class="enter-prompt" id="enterPrompt">
+        Presiona E para ingresar
+    </div>
+
+    <!-- Mission/Vision Panel -->
+    <div class="mission-panel" id="missionPanel">
+        <button class="close-btn" onclick="hideMissionPanel()">×</button>
+        <h2>CEA-CATAVI</h2>
+        <h3>🎯 Misión</h3>
+        <ul>
+            <li>Mejorar la calidad de vida de las personas a través de una educación que fomente la responsabilidad, solidaridad y justicia social.</li>
+            <li>Desarrollar acciones para que los estudiantes logren sus metas y obtengan sus títulos de bachilleres o carreras técnicas, sin importar la edad o el género.</li>
+        </ul>
+        <h3>🔭 Visión</h3>
+        <ul>
+            <li>Garantizar que todos los bolivianos tengan acceso a una educación de calidad y pertinente, contribuyendo a una sociedad más justa.</li>
+            <li>Contribuir al desarrollo del país mediante una educación que prepare a los ciudadanos para nuevas oportunidades laborales o para continuar sus estudios superiores.</li>
+        </ul>
+    </div>
+
+    <!-- Gallery Panel -->
+    <div class="gallery-panel" id="galleryPanel">
+        <button class="close-btn" onclick="hideGalleryPanel()">×</button>
+        <h2>📸 Galería CEA-CATAVI</h2>
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Gallery items will be added here -->
+        </div>
+    </div>
+
+    <!-- Gallery Button -->
+    <button class="gallery-btn" onclick="showGalleryPanel()">Ver Galería</button>
+
+    <!-- Info Panel -->
+    <div class="info-panel" id="infoPanel">
+        <button class="close-btn" onclick="hideInfoPanel()">×</button>
+        <h2 id="panelTitle"></h2>
+        <p id="panelDescription"></p>
+        <div class="features">
+            <h3>Características:</h3>
+            <ul id="panelFeatures"></ul>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
